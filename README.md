@@ -360,6 +360,18 @@ The thinking behind the project is in `analysis.md`, and the event schema design
 
 ---
 
+# Screenshots
+
+The dashboard (top):
+
+![Dashboard overview](screenshots/dashboard-overview.png)
+
+Drilling into the largest drop-off — Completed Game 1 → Signed Up (29 users, 54.0% conversion):
+
+![Dashboard drill-down](screenshots/dashboard-drilldown-signup.png)
+
+---
+
 # Expected Output
 
 Running the project should produce output similar to:

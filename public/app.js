@@ -47,26 +47,34 @@ function ease(t) {
   return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
 }
 
-function animateNumber(el, to, dur = 600, suffix = '') {
-  const from = parseFloat(el.textContent) || 0;
+function tweenTo(from, to, dur, set) {
+  set(to);
+  if (from === to) return;
   const t0 = performance.now();
   const frame = (now) => {
     const p = Math.min(1, (now - t0) / dur);
-    el.textContent = (from + (to - from) * ease(p)).toFixed(suffix ? 1 : 0) + suffix;
+    set(from + (to - from) * ease(p));
     if (p < 1) requestAnimationFrame(frame);
   };
   requestAnimationFrame(frame);
 }
 
-function animateAttr(el, attr, to, dur = 550) {
-  const from = parseFloat(el.getAttribute(attr)) || 0;
-  const t0 = performance.now();
-  const frame = (now) => {
-    const p = Math.min(1, (now - t0) / dur);
-    el.setAttribute(attr, from + (to - from) * ease(p));
-    if (p < 1) requestAnimationFrame(frame);
-  };
-  requestAnimationFrame(frame);
+function animateNumber(el, to, dur = 600, suffix = '') {
+  const from = parseFloat(el.textContent) || 0;
+  const digits = suffix ? 1 : 0;
+  tweenTo(from, to, dur, (v) => {
+    el.textContent = v.toFixed(digits) + suffix;
+  });
+}
+
+function animateBarWidth(el, to, dur = 600) {
+  tweenTo(0, to, dur, (v) => el.setAttribute('width', v));
+}
+
+function animateDivWidth(el, to, dur = 600) {
+  tweenTo(0, to, dur, (v) => {
+    el.style.width = v + '%';
+  });
 }
 
 function pct(part, whole) {
@@ -154,7 +162,7 @@ function renderFunnel() {
     bar.setAttribute('height', STEP_H);
     bar.setAttribute('rx', 7);
     svg.appendChild(bar);
-    animateAttr(bar, 'width', w, 600);
+    animateBarWidth(bar, w, 600);
 
     const label = ns('text');
     label.setAttribute('class', 'step-label');
@@ -327,7 +335,7 @@ function renderCohorts() {
     row.append(label, bar, count, pctEl);
     wrap.appendChild(row);
 
-    animateAttr(fill, 'width', (c.count / maxCount) * 100, 600);
+    animateDivWidth(fill, (c.count / maxCount) * 100, 600);
     animateNumber(count, c.count, 600);
   }
 }
@@ -367,7 +375,7 @@ function renderSeg(containerId, segs, filterKey) {
     row.append(name, bar, info);
     wrap.appendChild(row);
 
-    animateAttr(fill, 'width', seg.activationRate * 100, 600);
+    animateDivWidth(fill, seg.activationRate * 100, 600);
 
     bar.title = `${seg.value}: ${seg.users} users, ${pct(seg.activated, seg.users)} activated`;
     bar.addEventListener('click', () => {
@@ -391,4 +399,12 @@ async function refresh() {
   renderSegments();
 }
 
-initFilters().then(refresh);
+const queryStep = parseInt(new URLSearchParams(location.search).get('step'), 10);
+
+initFilters()
+  .then(refresh)
+  .then(() => {
+    if (!Number.isNaN(queryStep) && queryStep >= 0 && queryStep < STEPS.length) {
+      selectStep(queryStep);
+    }
+  });
