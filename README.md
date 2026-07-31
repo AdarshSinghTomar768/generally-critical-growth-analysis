@@ -396,13 +396,23 @@ Largest Drop-off        : Game 1 Completion → Signup
 
 # Learning Outcomes
 
-This project demonstrates:
+This is a **product and growth assignment, not a frontend build**. The code is
+deliberately small — its only job is to test the thinking and turn raw tracking
+data into an answer. What the project demonstrates:
 
-* Product Thinking
-* Growth Analytics
-* Funnel Analysis
-* Event Tracking Design
-* Data Modeling
-* JavaScript Data Processing
-* Experiment Design
-* Analytical Reasoning
+* **Framing analysis around a business question** — "why do only 20% of users
+  activate?" — instead of shipping dashboards for their own sake.
+* **Questioning a metric before trusting it** — evaluating whether "two games +
+  signup" actually captures user value, and what it hides.
+* **Translating a metric into a user journey** — breaking activation into
+  observable steps and locating exactly where users abandon the product.
+* **Prioritising by impact** — attacking the single step that costs the most
+  users (Game 1 completion → signup), not the step that is easiest to measure.
+* **Designing data around a question** — only the events that earn their place,
+  just enough to prove or kill a hypothesis.
+* **Turning events into an answer** — a funnel, an activation rate, and a
+  drop-off diagnosis computed from raw tracking data.
+* **Making one falsifiable call** — a change with a hypothesis, an expected
+  effect on the 20%, a success metric, and a clear way to know you were wrong.
+* **Writing analytics code that runs** — the implementation exists to validate
+  the analysis, and it runs with zero dependencies.
