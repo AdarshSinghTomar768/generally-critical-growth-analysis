@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Generally Critical — Activation Funnel</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">GC</span>
+        <div>
+          <h1>Activation Funnel</h1>
+          <p class="sub">Why do only 20% of users activate?</p>
+        </div>
+      </div>
+      <div class="filters">
+        <label>Device
+          <select id="device-filter"><option value="">All</option></select>
+        </label>
+        <label>Source
+          <select id="source-filter"><option value="">All</option></select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section class="stats">
+        <div class="stat card"><p class="stat-value" id="stat-visitors">0</p><p class="stat-label">Visitors</p></div>
+        <div class="stat card"><p class="stat-value" id="stat-finished">0</p><p class="stat-label">Finished a game</p></div>
+        <div class="stat card"><p class="stat-value" id="stat-activated">0</p><p class="stat-label">Activated users</p></div>
+        <div class="stat card highlight"><p class="stat-value" id="stat-rate">0%</p><p class="stat-label">Activation rate</p></div>
+      </section>
+
+      <div class="layout">
+        <section class="card funnel-card">
+          <h2>Funnel <span class="hint">hover a bar &middot; click to drill into a step</span></h2>
+          <div class="funnel-wrap" id="funnel-wrap">
+            <svg id="funnel" viewBox="0 0 680 300" role="img" aria-label="Activation funnel"></svg>
+            <div class="tip hidden" id="tip"></div>
+          </div>
+        </section>
+
+        <aside class="card detail-card">
+          <h2 id="detail-title">Click a step to investigate</h2>
+          <p class="detail-why" id="detail-why">
+            The funnel shows the five steps on the way to activation. Click any bar to
+            see what happens at that step, how many users leave there, and why.
+          </p>
+          <div class="detail-stats">
+            <div class="ds"><span class="ds-num" id="detail-entered">–</span><span class="ds-label">Entered</span></div>
+            <div class="ds"><span class="ds-num" id="detail-dropped">–</span><span class="ds-label">Dropped here</span></div>
+            <div class="ds"><span class="ds-num" id="detail-conv">–</span><span class="ds-label">Conversion</span></div>
+          </div>
+          <h3 class="detail-users-title">Who's in this step</h3>
+          <ul class="user-list" id="detail-users"></ul>
+        </aside>
+      </div>
+
+      <div class="layout bottom">
+        <section class="card">
+          <h2>User cohorts <span class="hint">what each person did, from landing to activation</span></h2>
+          <div id="cohorts" class="cohorts"></div>
+        </section>
+
+        <section class="card">
+          <h2>By device &amp; source</h2>
+          <div class="seg-grid">
+            <div id="device-segs" class="segs"></div>
+            <div id="source-segs" class="segs"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <code>node index.js</code> for the CLI report &middot; data in <code>sample-data.json</code>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
