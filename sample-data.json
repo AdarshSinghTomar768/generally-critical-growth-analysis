@@ -1,0 +1,2956 @@
+[
+  {
+    "event": "page_view",
+    "user_id": "u008",
+    "session_id": "u008_s1",
+    "timestamp": "2026-07-16T10:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u070",
+    "session_id": "u070_s1",
+    "timestamp": "2026-07-16T10:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u019",
+    "session_id": "u019_s1",
+    "timestamp": "2026-07-16T11:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u048",
+    "session_id": "u048_s1",
+    "timestamp": "2026-07-16T11:06:00.000Z",
+    "game_number": 1,
+    "score": 1247,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u065",
+    "session_id": "u065_s1",
+    "timestamp": "2026-07-16T11:06:00.000Z",
+    "game_number": 1,
+    "score": 867,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u005",
+    "session_id": "u005_s1",
+    "timestamp": "2026-07-16T12:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u065",
+    "session_id": "u065_s1",
+    "timestamp": "2026-07-16T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u070",
+    "session_id": "u070_s1",
+    "timestamp": "2026-07-16T12:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u088",
+    "session_id": "u088_s1",
+    "timestamp": "2026-07-16T13:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u065",
+    "session_id": "u065_s1",
+    "timestamp": "2026-07-16T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u019",
+    "session_id": "u019_s1",
+    "timestamp": "2026-07-16T14:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u048",
+    "session_id": "u048_s1",
+    "timestamp": "2026-07-16T14:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u088",
+    "session_id": "u088_s1",
+    "timestamp": "2026-07-16T14:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u070",
+    "session_id": "u070_s1",
+    "timestamp": "2026-07-16T14:06:00.000Z",
+    "game_number": 1,
+    "score": 980,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u025",
+    "session_id": "u025_s1",
+    "timestamp": "2026-07-16T15:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u025",
+    "session_id": "u025_s1",
+    "timestamp": "2026-07-16T15:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u048",
+    "session_id": "u048_s1",
+    "timestamp": "2026-07-16T15:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u088",
+    "session_id": "u088_s1",
+    "timestamp": "2026-07-16T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1035,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u009",
+    "session_id": "u009_s1",
+    "timestamp": "2026-07-17T10:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u062",
+    "session_id": "u062_s1",
+    "timestamp": "2026-07-17T10:06:00.000Z",
+    "game_number": 1,
+    "score": 873,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u091",
+    "session_id": "u091_s1",
+    "timestamp": "2026-07-17T11:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u091",
+    "session_id": "u091_s1",
+    "timestamp": "2026-07-17T11:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u010",
+    "session_id": "u010_s1",
+    "timestamp": "2026-07-17T12:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u062",
+    "session_id": "u062_s1",
+    "timestamp": "2026-07-17T12:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u068",
+    "session_id": "u068_s1",
+    "timestamp": "2026-07-17T12:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u023",
+    "session_id": "u023_s1",
+    "timestamp": "2026-07-17T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u023",
+    "session_id": "u023_s1",
+    "timestamp": "2026-07-17T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u038",
+    "session_id": "u038_s1",
+    "timestamp": "2026-07-17T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u038",
+    "session_id": "u038_s1",
+    "timestamp": "2026-07-17T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1087,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u068",
+    "session_id": "u068_s1",
+    "timestamp": "2026-07-17T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1022,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u038",
+    "session_id": "u038_s1",
+    "timestamp": "2026-07-17T14:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u042",
+    "session_id": "u042_s1",
+    "timestamp": "2026-07-17T14:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u062",
+    "session_id": "u062_s1",
+    "timestamp": "2026-07-17T14:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u068",
+    "session_id": "u068_s1",
+    "timestamp": "2026-07-17T15:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u042",
+    "session_id": "u042_s1",
+    "timestamp": "2026-07-17T15:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u042",
+    "session_id": "u042_s1",
+    "timestamp": "2026-07-17T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1096,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u091",
+    "session_id": "u091_s1",
+    "timestamp": "2026-07-17T15:06:00.000Z",
+    "game_number": 1,
+    "score": 867,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u040",
+    "session_id": "u040_s1",
+    "timestamp": "2026-07-18T10:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u095",
+    "session_id": "u095_s1",
+    "timestamp": "2026-07-18T10:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u056",
+    "session_id": "u056_s1",
+    "timestamp": "2026-07-18T11:06:00.000Z",
+    "game_number": 1,
+    "score": 1229,
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u016",
+    "session_id": "u016_s1",
+    "timestamp": "2026-07-18T12:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u056",
+    "session_id": "u056_s1",
+    "timestamp": "2026-07-18T12:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u095",
+    "session_id": "u095_s1",
+    "timestamp": "2026-07-18T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u056",
+    "session_id": "u056_s1",
+    "timestamp": "2026-07-18T12:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u066",
+    "session_id": "u066_s1",
+    "timestamp": "2026-07-18T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1001,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u066",
+    "session_id": "u066_s1",
+    "timestamp": "2026-07-18T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u081",
+    "session_id": "u081_s1",
+    "timestamp": "2026-07-18T13:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u081",
+    "session_id": "u081_s1",
+    "timestamp": "2026-07-18T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1005,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u040",
+    "session_id": "u040_s1",
+    "timestamp": "2026-07-18T14:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u051",
+    "session_id": "u051_s1",
+    "timestamp": "2026-07-18T14:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u066",
+    "session_id": "u066_s1",
+    "timestamp": "2026-07-18T14:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u051",
+    "session_id": "u051_s1",
+    "timestamp": "2026-07-18T15:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u081",
+    "session_id": "u081_s1",
+    "timestamp": "2026-07-18T15:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u040",
+    "session_id": "u040_s1",
+    "timestamp": "2026-07-18T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1115,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u051",
+    "session_id": "u051_s1",
+    "timestamp": "2026-07-18T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1104,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u095",
+    "session_id": "u095_s1",
+    "timestamp": "2026-07-18T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1107,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u022",
+    "session_id": "u022_s1",
+    "timestamp": "2026-07-19T10:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u054",
+    "session_id": "u054_s1",
+    "timestamp": "2026-07-19T10:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u093",
+    "session_id": "u093_s1",
+    "timestamp": "2026-07-19T10:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u091",
+    "session_id": "u091_s2",
+    "timestamp": "2026-07-19T10:01:00.000Z",
+    "game_number": 2,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u093",
+    "session_id": "u093_s1",
+    "timestamp": "2026-07-19T10:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u088",
+    "session_id": "u088_s2",
+    "timestamp": "2026-07-19T10:08:00.000Z",
+    "method": "google",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u006",
+    "session_id": "u006_s1",
+    "timestamp": "2026-07-19T11:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u026",
+    "session_id": "u026_s1",
+    "timestamp": "2026-07-19T11:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u059",
+    "session_id": "u059_s1",
+    "timestamp": "2026-07-19T11:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u097",
+    "session_id": "u097_s1",
+    "timestamp": "2026-07-19T11:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u053",
+    "session_id": "u053_s1",
+    "timestamp": "2026-07-19T11:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u086",
+    "session_id": "u086_s1",
+    "timestamp": "2026-07-19T11:06:00.000Z",
+    "game_number": 1,
+    "score": 953,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u091",
+    "session_id": "u091_s2",
+    "timestamp": "2026-07-19T11:08:00.000Z",
+    "method": "apple",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u050",
+    "session_id": "u050_s1",
+    "timestamp": "2026-07-19T12:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u073",
+    "session_id": "u073_s1",
+    "timestamp": "2026-07-19T12:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u050",
+    "session_id": "u050_s1",
+    "timestamp": "2026-07-19T12:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u088",
+    "session_id": "u088_s2",
+    "timestamp": "2026-07-19T12:01:00.000Z",
+    "game_number": 2,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u100",
+    "session_id": "u100_s1",
+    "timestamp": "2026-07-19T12:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u050",
+    "session_id": "u050_s1",
+    "timestamp": "2026-07-19T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1170,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u054",
+    "session_id": "u054_s1",
+    "timestamp": "2026-07-19T12:06:00.000Z",
+    "game_number": 1,
+    "score": 956,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u059",
+    "session_id": "u059_s1",
+    "timestamp": "2026-07-19T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1198,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u096",
+    "session_id": "u096_s1",
+    "timestamp": "2026-07-19T12:06:00.000Z",
+    "game_number": 1,
+    "score": 927,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u097",
+    "session_id": "u097_s1",
+    "timestamp": "2026-07-19T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1141,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u053",
+    "session_id": "u053_s1",
+    "timestamp": "2026-07-19T13:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u022",
+    "session_id": "u022_s1",
+    "timestamp": "2026-07-19T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u086",
+    "session_id": "u086_s1",
+    "timestamp": "2026-07-19T13:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u097",
+    "session_id": "u097_s1",
+    "timestamp": "2026-07-19T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u093",
+    "session_id": "u093_s1",
+    "timestamp": "2026-07-19T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1193,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u068",
+    "session_id": "u068_s2",
+    "timestamp": "2026-07-19T13:08:00.000Z",
+    "method": "apple",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u070",
+    "session_id": "u070_s2",
+    "timestamp": "2026-07-19T13:08:00.000Z",
+    "method": "google",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u015",
+    "session_id": "u015_s1",
+    "timestamp": "2026-07-19T14:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u086",
+    "session_id": "u086_s1",
+    "timestamp": "2026-07-19T14:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u026",
+    "session_id": "u026_s1",
+    "timestamp": "2026-07-19T14:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u032",
+    "session_id": "u032_s1",
+    "timestamp": "2026-07-19T14:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u073",
+    "session_id": "u073_s1",
+    "timestamp": "2026-07-19T14:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u073",
+    "session_id": "u073_s1",
+    "timestamp": "2026-07-19T14:06:00.000Z",
+    "game_number": 1,
+    "score": 1138,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u032",
+    "session_id": "u032_s1",
+    "timestamp": "2026-07-19T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u096",
+    "session_id": "u096_s1",
+    "timestamp": "2026-07-19T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u100",
+    "session_id": "u100_s1",
+    "timestamp": "2026-07-19T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u054",
+    "session_id": "u054_s1",
+    "timestamp": "2026-07-19T15:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u059",
+    "session_id": "u059_s1",
+    "timestamp": "2026-07-19T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u096",
+    "session_id": "u096_s1",
+    "timestamp": "2026-07-19T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u053",
+    "session_id": "u053_s1",
+    "timestamp": "2026-07-19T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1142,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u088",
+    "session_id": "u088_s2",
+    "timestamp": "2026-07-19T15:06:00.000Z",
+    "game_number": 2,
+    "score": 1120,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u091",
+    "session_id": "u091_s2",
+    "timestamp": "2026-07-19T15:06:00.000Z",
+    "game_number": 2,
+    "score": 1157,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u100",
+    "session_id": "u100_s1",
+    "timestamp": "2026-07-19T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1162,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u072",
+    "session_id": "u072_s1",
+    "timestamp": "2026-07-20T10:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u077",
+    "session_id": "u077_s1",
+    "timestamp": "2026-07-20T10:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u085",
+    "session_id": "u085_s1",
+    "timestamp": "2026-07-20T10:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u044",
+    "session_id": "u044_s1",
+    "timestamp": "2026-07-20T10:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u080",
+    "session_id": "u080_s1",
+    "timestamp": "2026-07-20T10:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u044",
+    "session_id": "u044_s1",
+    "timestamp": "2026-07-20T10:06:00.000Z",
+    "game_number": 1,
+    "score": 1182,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u087",
+    "session_id": "u087_s1",
+    "timestamp": "2026-07-20T10:06:00.000Z",
+    "game_number": 1,
+    "score": 894,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u001",
+    "session_id": "u001_s1",
+    "timestamp": "2026-07-20T11:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u036",
+    "session_id": "u036_s1",
+    "timestamp": "2026-07-20T11:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u087",
+    "session_id": "u087_s1",
+    "timestamp": "2026-07-20T11:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u036",
+    "session_id": "u036_s1",
+    "timestamp": "2026-07-20T11:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u081",
+    "session_id": "u081_s2",
+    "timestamp": "2026-07-20T11:01:00.000Z",
+    "game_number": 2,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u094",
+    "session_id": "u094_s1",
+    "timestamp": "2026-07-20T11:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u096",
+    "session_id": "u096_s2",
+    "timestamp": "2026-07-20T11:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u072",
+    "session_id": "u072_s1",
+    "timestamp": "2026-07-20T11:06:00.000Z",
+    "game_number": 1,
+    "score": 1236,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u077",
+    "session_id": "u077_s1",
+    "timestamp": "2026-07-20T11:06:00.000Z",
+    "game_number": 1,
+    "score": 976,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u080",
+    "session_id": "u080_s1",
+    "timestamp": "2026-07-20T12:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u077",
+    "session_id": "u077_s1",
+    "timestamp": "2026-07-20T12:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u085",
+    "session_id": "u085_s1",
+    "timestamp": "2026-07-20T12:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u071",
+    "session_id": "u071_s1",
+    "timestamp": "2026-07-20T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1240,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u085",
+    "session_id": "u085_s1",
+    "timestamp": "2026-07-20T12:06:00.000Z",
+    "game_number": 1,
+    "score": 941,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u081",
+    "session_id": "u081_s2",
+    "timestamp": "2026-07-20T12:08:00.000Z",
+    "method": "google",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u029",
+    "session_id": "u029_s1",
+    "timestamp": "2026-07-20T13:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u094",
+    "session_id": "u094_s1",
+    "timestamp": "2026-07-20T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u029",
+    "session_id": "u029_s1",
+    "timestamp": "2026-07-20T13:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u071",
+    "session_id": "u071_s1",
+    "timestamp": "2026-07-20T13:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u072",
+    "session_id": "u072_s1",
+    "timestamp": "2026-07-20T13:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u094",
+    "session_id": "u094_s1",
+    "timestamp": "2026-07-20T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1029,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u096",
+    "session_id": "u096_s2",
+    "timestamp": "2026-07-20T13:06:00.000Z",
+    "game_number": 2,
+    "score": 1178,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u007",
+    "session_id": "u007_s1",
+    "timestamp": "2026-07-20T14:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u071",
+    "session_id": "u071_s1",
+    "timestamp": "2026-07-20T14:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u096",
+    "session_id": "u096_s2",
+    "timestamp": "2026-07-20T14:08:00.000Z",
+    "method": "apple",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u044",
+    "session_id": "u044_s1",
+    "timestamp": "2026-07-20T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u087",
+    "session_id": "u087_s1",
+    "timestamp": "2026-07-20T15:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u080",
+    "session_id": "u080_s1",
+    "timestamp": "2026-07-20T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1013,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u081",
+    "session_id": "u081_s2",
+    "timestamp": "2026-07-20T15:06:00.000Z",
+    "game_number": 2,
+    "score": 1042,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u012",
+    "session_id": "u012_s1",
+    "timestamp": "2026-07-21T10:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u090",
+    "session_id": "u090_s1",
+    "timestamp": "2026-07-21T10:06:00.000Z",
+    "game_number": 1,
+    "score": 913,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u086",
+    "session_id": "u086_s2",
+    "timestamp": "2026-07-21T11:01:00.000Z",
+    "game_number": 2,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u090",
+    "session_id": "u090_s1",
+    "timestamp": "2026-07-21T11:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u092",
+    "session_id": "u092_s1",
+    "timestamp": "2026-07-21T11:06:00.000Z",
+    "game_number": 1,
+    "score": 850,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u024",
+    "session_id": "u024_s1",
+    "timestamp": "2026-07-21T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u075",
+    "session_id": "u075_s1",
+    "timestamp": "2026-07-21T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u086",
+    "session_id": "u086_s2",
+    "timestamp": "2026-07-21T12:06:00.000Z",
+    "game_number": 2,
+    "score": 1042,
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u086",
+    "session_id": "u086_s2",
+    "timestamp": "2026-07-21T12:08:00.000Z",
+    "method": "google",
+    "source": "direct",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u060",
+    "session_id": "u060_s1",
+    "timestamp": "2026-07-21T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u069",
+    "session_id": "u069_s1",
+    "timestamp": "2026-07-21T13:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u092",
+    "session_id": "u092_s1",
+    "timestamp": "2026-07-21T13:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u069",
+    "session_id": "u069_s1",
+    "timestamp": "2026-07-21T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1177,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u075",
+    "session_id": "u075_s1",
+    "timestamp": "2026-07-21T13:06:00.000Z",
+    "game_number": 1,
+    "score": 897,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u069",
+    "session_id": "u069_s1",
+    "timestamp": "2026-07-21T14:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u079",
+    "session_id": "u079_s1",
+    "timestamp": "2026-07-21T14:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u024",
+    "session_id": "u024_s1",
+    "timestamp": "2026-07-21T14:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u060",
+    "session_id": "u060_s1",
+    "timestamp": "2026-07-21T14:06:00.000Z",
+    "game_number": 1,
+    "score": 864,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u080",
+    "session_id": "u080_s2",
+    "timestamp": "2026-07-21T14:08:00.000Z",
+    "method": "apple",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u060",
+    "session_id": "u060_s1",
+    "timestamp": "2026-07-21T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u090",
+    "session_id": "u090_s1",
+    "timestamp": "2026-07-21T15:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u092",
+    "session_id": "u092_s1",
+    "timestamp": "2026-07-21T15:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u075",
+    "session_id": "u075_s1",
+    "timestamp": "2026-07-21T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u079",
+    "session_id": "u079_s1",
+    "timestamp": "2026-07-21T15:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u079",
+    "session_id": "u079_s1",
+    "timestamp": "2026-07-21T15:06:00.000Z",
+    "game_number": 1,
+    "score": 864,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u003",
+    "session_id": "u003_s1",
+    "timestamp": "2026-07-22T10:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u061",
+    "session_id": "u061_s1",
+    "timestamp": "2026-07-22T10:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u093",
+    "session_id": "u093_s2",
+    "timestamp": "2026-07-22T10:01:00.000Z",
+    "game_number": 2,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u061",
+    "session_id": "u061_s1",
+    "timestamp": "2026-07-22T10:06:00.000Z",
+    "game_number": 1,
+    "score": 1137,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u047",
+    "session_id": "u047_s1",
+    "timestamp": "2026-07-22T11:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u063",
+    "session_id": "u063_s1",
+    "timestamp": "2026-07-22T11:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u082",
+    "session_id": "u082_s1",
+    "timestamp": "2026-07-22T11:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u061",
+    "session_id": "u061_s1",
+    "timestamp": "2026-07-22T11:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u082",
+    "session_id": "u082_s1",
+    "timestamp": "2026-07-22T11:06:00.000Z",
+    "game_number": 1,
+    "score": 1051,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u057",
+    "session_id": "u057_s1",
+    "timestamp": "2026-07-22T12:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u058",
+    "session_id": "u058_s1",
+    "timestamp": "2026-07-22T12:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u047",
+    "session_id": "u047_s1",
+    "timestamp": "2026-07-22T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1013,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u057",
+    "session_id": "u057_s1",
+    "timestamp": "2026-07-22T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1164,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u058",
+    "session_id": "u058_s1",
+    "timestamp": "2026-07-22T12:06:00.000Z",
+    "game_number": 1,
+    "score": 1237,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u087",
+    "session_id": "u087_s2",
+    "timestamp": "2026-07-22T12:08:00.000Z",
+    "method": "google",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u095",
+    "session_id": "u095_s2",
+    "timestamp": "2026-07-22T12:08:00.000Z",
+    "method": "google",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u058",
+    "session_id": "u058_s1",
+    "timestamp": "2026-07-22T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u082",
+    "session_id": "u082_s1",
+    "timestamp": "2026-07-22T13:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u095",
+    "session_id": "u095_s2",
+    "timestamp": "2026-07-22T13:06:00.000Z",
+    "game_number": 2,
+    "score": 1185,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u069",
+    "session_id": "u069_s2",
+    "timestamp": "2026-07-22T13:08:00.000Z",
+    "method": "apple",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u075",
+    "session_id": "u075_s2",
+    "timestamp": "2026-07-22T13:08:00.000Z",
+    "method": "apple",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u093",
+    "session_id": "u093_s2",
+    "timestamp": "2026-07-22T13:08:00.000Z",
+    "method": "email",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u057",
+    "session_id": "u057_s1",
+    "timestamp": "2026-07-22T14:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u047",
+    "session_id": "u047_s1",
+    "timestamp": "2026-07-22T14:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u095",
+    "session_id": "u095_s2",
+    "timestamp": "2026-07-22T14:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u063",
+    "session_id": "u063_s1",
+    "timestamp": "2026-07-22T14:06:00.000Z",
+    "game_number": 1,
+    "score": 1026,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u093",
+    "session_id": "u093_s2",
+    "timestamp": "2026-07-22T14:06:00.000Z",
+    "game_number": 2,
+    "score": 1154,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u063",
+    "session_id": "u063_s1",
+    "timestamp": "2026-07-22T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u087",
+    "session_id": "u087_s2",
+    "timestamp": "2026-07-22T15:01:00.000Z",
+    "game_number": 2,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u087",
+    "session_id": "u087_s2",
+    "timestamp": "2026-07-22T15:06:00.000Z",
+    "game_number": 2,
+    "score": 1189,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u073",
+    "session_id": "u073_s2",
+    "timestamp": "2026-07-22T15:08:00.000Z",
+    "method": "google",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u021",
+    "session_id": "u021_s1",
+    "timestamp": "2026-07-23T10:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u083",
+    "session_id": "u083_s1",
+    "timestamp": "2026-07-23T10:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u099",
+    "session_id": "u099_s1",
+    "timestamp": "2026-07-23T10:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u076",
+    "session_id": "u076_s1",
+    "timestamp": "2026-07-23T10:06:00.000Z",
+    "game_number": 1,
+    "score": 1206,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u028",
+    "session_id": "u028_s1",
+    "timestamp": "2026-07-23T11:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u055",
+    "session_id": "u055_s1",
+    "timestamp": "2026-07-23T11:06:00.000Z",
+    "game_number": 1,
+    "score": 1165,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u071",
+    "session_id": "u071_s2",
+    "timestamp": "2026-07-23T11:08:00.000Z",
+    "method": "email",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u017",
+    "session_id": "u017_s1",
+    "timestamp": "2026-07-23T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u099",
+    "session_id": "u099_s1",
+    "timestamp": "2026-07-23T12:06:00.000Z",
+    "game_number": 1,
+    "score": 950,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u028",
+    "session_id": "u028_s1",
+    "timestamp": "2026-07-23T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u030",
+    "session_id": "u030_s1",
+    "timestamp": "2026-07-23T13:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u055",
+    "session_id": "u055_s1",
+    "timestamp": "2026-07-23T13:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u083",
+    "session_id": "u083_s1",
+    "timestamp": "2026-07-23T13:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u098",
+    "session_id": "u098_s1",
+    "timestamp": "2026-07-23T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u021",
+    "session_id": "u021_s1",
+    "timestamp": "2026-07-23T13:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u098",
+    "session_id": "u098_s1",
+    "timestamp": "2026-07-23T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u100",
+    "session_id": "u100_s2",
+    "timestamp": "2026-07-23T13:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u083",
+    "session_id": "u083_s1",
+    "timestamp": "2026-07-23T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1036,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u094",
+    "session_id": "u094_s2",
+    "timestamp": "2026-07-23T13:06:00.000Z",
+    "game_number": 2,
+    "score": 887,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u076",
+    "session_id": "u076_s1",
+    "timestamp": "2026-07-23T14:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u030",
+    "session_id": "u030_s1",
+    "timestamp": "2026-07-23T14:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u085",
+    "session_id": "u085_s2",
+    "timestamp": "2026-07-23T14:01:00.000Z",
+    "game_number": 2,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u094",
+    "session_id": "u094_s2",
+    "timestamp": "2026-07-23T14:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u098",
+    "session_id": "u098_s1",
+    "timestamp": "2026-07-23T14:06:00.000Z",
+    "game_number": 1,
+    "score": 885,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u100",
+    "session_id": "u100_s2",
+    "timestamp": "2026-07-23T14:06:00.000Z",
+    "game_number": 2,
+    "score": 922,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u085",
+    "session_id": "u085_s2",
+    "timestamp": "2026-07-23T14:08:00.000Z",
+    "method": "apple",
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u094",
+    "session_id": "u094_s2",
+    "timestamp": "2026-07-23T14:08:00.000Z",
+    "method": "google",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u100",
+    "session_id": "u100_s2",
+    "timestamp": "2026-07-23T14:08:00.000Z",
+    "method": "google",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u074",
+    "session_id": "u074_s1",
+    "timestamp": "2026-07-23T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u099",
+    "session_id": "u099_s1",
+    "timestamp": "2026-07-23T15:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u055",
+    "session_id": "u055_s1",
+    "timestamp": "2026-07-23T15:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u074",
+    "session_id": "u074_s1",
+    "timestamp": "2026-07-23T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u076",
+    "session_id": "u076_s1",
+    "timestamp": "2026-07-23T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u074",
+    "session_id": "u074_s1",
+    "timestamp": "2026-07-23T15:06:00.000Z",
+    "game_number": 1,
+    "score": 928,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u085",
+    "session_id": "u085_s2",
+    "timestamp": "2026-07-23T15:06:00.000Z",
+    "game_number": 2,
+    "score": 1247,
+    "source": "referral",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u078",
+    "session_id": "u078_s1",
+    "timestamp": "2026-07-24T10:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u046",
+    "session_id": "u046_s1",
+    "timestamp": "2026-07-24T10:06:00.000Z",
+    "game_number": 1,
+    "score": 992,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u078",
+    "session_id": "u078_s1",
+    "timestamp": "2026-07-24T10:06:00.000Z",
+    "game_number": 1,
+    "score": 1087,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u090",
+    "session_id": "u090_s2",
+    "timestamp": "2026-07-24T10:06:00.000Z",
+    "game_number": 2,
+    "score": 1024,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u092",
+    "session_id": "u092_s2",
+    "timestamp": "2026-07-24T10:06:00.000Z",
+    "game_number": 2,
+    "score": 1017,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u072",
+    "session_id": "u072_s2",
+    "timestamp": "2026-07-24T10:08:00.000Z",
+    "method": "apple",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u082",
+    "session_id": "u082_s2",
+    "timestamp": "2026-07-24T10:08:00.000Z",
+    "method": "apple",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u046",
+    "session_id": "u046_s1",
+    "timestamp": "2026-07-24T11:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u098",
+    "session_id": "u098_s2",
+    "timestamp": "2026-07-24T11:06:00.000Z",
+    "game_number": 2,
+    "score": 1214,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u090",
+    "session_id": "u090_s2",
+    "timestamp": "2026-07-24T12:01:00.000Z",
+    "game_number": 2,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u092",
+    "session_id": "u092_s2",
+    "timestamp": "2026-07-24T12:01:00.000Z",
+    "game_number": 2,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u097",
+    "session_id": "u097_s2",
+    "timestamp": "2026-07-24T12:06:00.000Z",
+    "game_number": 2,
+    "score": 1170,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u011",
+    "session_id": "u011_s1",
+    "timestamp": "2026-07-24T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u097",
+    "session_id": "u097_s2",
+    "timestamp": "2026-07-24T13:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u037",
+    "session_id": "u037_s1",
+    "timestamp": "2026-07-24T14:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u046",
+    "session_id": "u046_s1",
+    "timestamp": "2026-07-24T14:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u098",
+    "session_id": "u098_s2",
+    "timestamp": "2026-07-24T14:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u098",
+    "session_id": "u098_s2",
+    "timestamp": "2026-07-24T14:08:00.000Z",
+    "method": "email",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u037",
+    "session_id": "u037_s1",
+    "timestamp": "2026-07-24T15:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u078",
+    "session_id": "u078_s1",
+    "timestamp": "2026-07-24T15:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u082",
+    "session_id": "u082_s2",
+    "timestamp": "2026-07-24T15:01:00.000Z",
+    "game_number": 2,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u082",
+    "session_id": "u082_s2",
+    "timestamp": "2026-07-24T15:06:00.000Z",
+    "game_number": 2,
+    "score": 1225,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u079",
+    "session_id": "u079_s2",
+    "timestamp": "2026-07-24T15:08:00.000Z",
+    "method": "email",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u090",
+    "session_id": "u090_s2",
+    "timestamp": "2026-07-24T15:08:00.000Z",
+    "method": "google",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u092",
+    "session_id": "u092_s2",
+    "timestamp": "2026-07-24T15:08:00.000Z",
+    "method": "apple",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u097",
+    "session_id": "u097_s2",
+    "timestamp": "2026-07-24T15:08:00.000Z",
+    "method": "apple",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u018",
+    "session_id": "u018_s1",
+    "timestamp": "2026-07-25T10:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u033",
+    "session_id": "u033_s1",
+    "timestamp": "2026-07-25T10:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u043",
+    "session_id": "u043_s1",
+    "timestamp": "2026-07-25T10:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u049",
+    "session_id": "u049_s1",
+    "timestamp": "2026-07-25T10:06:00.000Z",
+    "game_number": 1,
+    "score": 990,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u064",
+    "session_id": "u064_s1",
+    "timestamp": "2026-07-25T10:06:00.000Z",
+    "game_number": 1,
+    "score": 867,
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u077",
+    "session_id": "u077_s2",
+    "timestamp": "2026-07-25T10:08:00.000Z",
+    "method": "email",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u002",
+    "session_id": "u002_s1",
+    "timestamp": "2026-07-25T11:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u034",
+    "session_id": "u034_s1",
+    "timestamp": "2026-07-25T11:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u035",
+    "session_id": "u035_s1",
+    "timestamp": "2026-07-25T11:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u020",
+    "session_id": "u020_s1",
+    "timestamp": "2026-07-25T12:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u045",
+    "session_id": "u045_s1",
+    "timestamp": "2026-07-25T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u099",
+    "session_id": "u099_s2",
+    "timestamp": "2026-07-25T12:01:00.000Z",
+    "game_number": 2,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u099",
+    "session_id": "u099_s2",
+    "timestamp": "2026-07-25T12:06:00.000Z",
+    "game_number": 2,
+    "score": 1220,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u099",
+    "session_id": "u099_s2",
+    "timestamp": "2026-07-25T12:08:00.000Z",
+    "method": "email",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u035",
+    "session_id": "u035_s1",
+    "timestamp": "2026-07-25T13:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u049",
+    "session_id": "u049_s1",
+    "timestamp": "2026-07-25T13:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u064",
+    "session_id": "u064_s1",
+    "timestamp": "2026-07-25T13:00:00.000Z",
+    "page": "landing",
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u049",
+    "session_id": "u049_s1",
+    "timestamp": "2026-07-25T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u064",
+    "session_id": "u064_s1",
+    "timestamp": "2026-07-25T13:01:00.000Z",
+    "game_number": 1,
+    "source": "referral",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u045",
+    "session_id": "u045_s1",
+    "timestamp": "2026-07-25T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1073,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u020",
+    "session_id": "u020_s1",
+    "timestamp": "2026-07-25T14:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u033",
+    "session_id": "u033_s1",
+    "timestamp": "2026-07-25T14:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u034",
+    "session_id": "u034_s1",
+    "timestamp": "2026-07-25T14:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u043",
+    "session_id": "u043_s1",
+    "timestamp": "2026-07-25T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u045",
+    "session_id": "u045_s1",
+    "timestamp": "2026-07-25T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u043",
+    "session_id": "u043_s1",
+    "timestamp": "2026-07-25T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1025,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u067",
+    "session_id": "u067_s1",
+    "timestamp": "2026-07-26T10:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u027",
+    "session_id": "u027_s1",
+    "timestamp": "2026-07-26T10:01:00.000Z",
+    "game_number": 1,
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u027",
+    "session_id": "u027_s1",
+    "timestamp": "2026-07-26T11:00:00.000Z",
+    "page": "landing",
+    "source": "direct",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u039",
+    "session_id": "u039_s1",
+    "timestamp": "2026-07-26T11:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u041",
+    "session_id": "u041_s1",
+    "timestamp": "2026-07-26T11:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u052",
+    "session_id": "u052_s1",
+    "timestamp": "2026-07-26T11:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u031",
+    "session_id": "u031_s1",
+    "timestamp": "2026-07-26T11:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u041",
+    "session_id": "u041_s1",
+    "timestamp": "2026-07-26T11:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u076",
+    "session_id": "u076_s2",
+    "timestamp": "2026-07-26T11:08:00.000Z",
+    "method": "apple",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u014",
+    "session_id": "u014_s1",
+    "timestamp": "2026-07-26T12:00:00.000Z",
+    "page": "landing",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u084",
+    "session_id": "u084_s1",
+    "timestamp": "2026-07-26T12:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u052",
+    "session_id": "u052_s1",
+    "timestamp": "2026-07-26T12:01:00.000Z",
+    "game_number": 1,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u067",
+    "session_id": "u067_s1",
+    "timestamp": "2026-07-26T12:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u004",
+    "session_id": "u004_s1",
+    "timestamp": "2026-07-26T13:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u031",
+    "session_id": "u031_s1",
+    "timestamp": "2026-07-26T13:00:00.000Z",
+    "page": "landing",
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u084",
+    "session_id": "u084_s1",
+    "timestamp": "2026-07-26T13:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u039",
+    "session_id": "u039_s1",
+    "timestamp": "2026-07-26T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1176,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u084",
+    "session_id": "u084_s1",
+    "timestamp": "2026-07-26T13:06:00.000Z",
+    "game_number": 1,
+    "score": 1203,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u039",
+    "session_id": "u039_s1",
+    "timestamp": "2026-07-26T14:01:00.000Z",
+    "game_number": 1,
+    "source": "paid",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u041",
+    "session_id": "u041_s1",
+    "timestamp": "2026-07-26T14:06:00.000Z",
+    "game_number": 1,
+    "score": 1206,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u052",
+    "session_id": "u052_s1",
+    "timestamp": "2026-07-26T14:06:00.000Z",
+    "game_number": 1,
+    "score": 1000,
+    "source": "social",
+    "device": "desktop"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u013",
+    "session_id": "u013_s1",
+    "timestamp": "2026-07-26T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "page_view",
+    "user_id": "u089",
+    "session_id": "u089_s1",
+    "timestamp": "2026-07-26T15:00:00.000Z",
+    "page": "landing",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u089",
+    "session_id": "u089_s1",
+    "timestamp": "2026-07-26T15:01:00.000Z",
+    "game_number": 1,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u067",
+    "session_id": "u067_s1",
+    "timestamp": "2026-07-26T15:06:00.000Z",
+    "game_number": 1,
+    "score": 1160,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u089",
+    "session_id": "u089_s1",
+    "timestamp": "2026-07-26T15:06:00.000Z",
+    "game_number": 1,
+    "score": 985,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u083",
+    "session_id": "u083_s2",
+    "timestamp": "2026-07-27T10:06:00.000Z",
+    "game_number": 2,
+    "score": 900,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u089",
+    "session_id": "u089_s2",
+    "timestamp": "2026-07-27T10:06:00.000Z",
+    "game_number": 2,
+    "score": 1106,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u083",
+    "session_id": "u083_s2",
+    "timestamp": "2026-07-27T10:08:00.000Z",
+    "method": "email",
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u089",
+    "session_id": "u089_s2",
+    "timestamp": "2026-07-27T10:08:00.000Z",
+    "method": "google",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u083",
+    "session_id": "u083_s2",
+    "timestamp": "2026-07-27T12:01:00.000Z",
+    "game_number": 2,
+    "source": "social",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u078",
+    "session_id": "u078_s2",
+    "timestamp": "2026-07-27T14:08:00.000Z",
+    "method": "email",
+    "source": "paid",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u089",
+    "session_id": "u089_s2",
+    "timestamp": "2026-07-27T15:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u074",
+    "session_id": "u074_s2",
+    "timestamp": "2026-07-28T13:08:00.000Z",
+    "method": "google",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u067",
+    "session_id": "u067_s2",
+    "timestamp": "2026-07-29T15:08:00.000Z",
+    "method": "apple",
+    "source": "organic",
+    "device": "mobile"
+  },
+  {
+    "event": "signup_completed",
+    "user_id": "u084",
+    "session_id": "u084_s2",
+    "timestamp": "2026-07-31T12:08:00.000Z",
+    "method": "apple",
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_completed",
+    "user_id": "u084",
+    "session_id": "u084_s2",
+    "timestamp": "2026-07-31T13:06:00.000Z",
+    "game_number": 2,
+    "score": 941,
+    "source": "organic",
+    "device": "desktop"
+  },
+  {
+    "event": "game_started",
+    "user_id": "u084",
+    "session_id": "u084_s2",
+    "timestamp": "2026-07-31T14:01:00.000Z",
+    "game_number": 2,
+    "source": "organic",
+    "device": "desktop"
+  }
+]
